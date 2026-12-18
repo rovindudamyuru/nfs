@@ -1,0 +1,8 @@
+NFS OVERDRIVE - Cloudflare Pages + Upstash Redis
+Folder layout:  public/ (the game)   functions/api.js (the backend, served at /api)
+Build settings: Framework = None, Build command = (empty), Output directory = public
+Environment variables (Settings > Variables and Secrets, Production):
+  UPSTASH_REDIS_REST_URL    = your Upstash REST URL
+  UPSTASH_REDIS_REST_TOKEN  = your Upstash REST token   (mark as Secret)
+  SESSION_SECRET            = any long random text      (mark as Secret)
+CLI deploy:  npx wrangler login   then   npx wrangler pages deploy public --project-name nfs-overdrive
